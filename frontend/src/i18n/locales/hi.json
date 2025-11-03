@@ -1,0 +1,84 @@
+{
+  "app": {
+    "name": "ज़ीरो हंगर",
+    "tagline": "भूख से लड़ना, एक भोजन एक समय में"
+  },
+  "nav": {
+    "home": "होम",
+    "donate": "भोजन दान करें",
+    "browse": "दान देखें",
+    "volunteer": "स्वयंसेवक",
+    "dashboard": "डैशबोर्ड",
+    "profile": "प्रोफ़ाइल",
+    "login": "लॉगिन",
+    "register": "रजिस्टर",
+    "logout": "लॉगआउट"
+  },
+  "auth": {
+    "login": "लॉगिन",
+    "register": "रजिस्टर करें",
+    "email": "ईमेल",
+    "phone": "फ़ोन नंबर",
+    "password": "पासवर्ड",
+    "name": "पूरा नाम",
+    "role": "मैं हूँ",
+    "donor": "दाता",
+    "receiver": "प्राप्तकर्ता/एनजीओ",
+    "volunteer": "स्वयंसेवक",
+    "loginSuccess": "सफलतापूर्वक लॉगिन हुआ",
+    "registerSuccess": "खाता सफलतापूर्वक बनाया गया",
+    "loginError": "अमान्य क्रेडेंशियल",
+    "requiredField": "यह फ़ील्ड आवश्यक है"
+  },
+  "donation": {
+    "create": "दान बनाएं",
+    "foodType": "भोजन का प्रकार",
+    "quantity": "मात्रा (किलो)",
+    "servings": "सर्विंग्स",
+    "vegetarian": "शाकाहारी",
+    "nonVegetarian": "मांसाहारी",
+    "packaged": "पैक किया हुआ",
+    "expiresAt": "समाप्ति समय",
+    "pickupAddress": "पिकअप पता",
+    "notes": "अतिरिक्त नोट्स",
+    "photos": "फ़ोटो अपलोड करें",
+    "submit": "दान सबमिट करें",
+    "status": {
+      "open": "खुला",
+      "claimed": "दावा किया गया",
+      "assigned": "सौंपा गया",
+      "picked_up": "उठाया गया",
+      "delivered": "वितरित",
+      "cancelled": "रद्द"
+    }
+  },
+  "map": {
+    "title": "आपके पास भोजन दान",
+    "searchArea": "इस क्षेत्र में खोजें",
+    "myLocation": "मेरा स्थान",
+    "filters": "फ़िल्टर"
+  },
+  "metrics": {
+    "kgSaved": "किलो भोजन बचाया",
+    "peopleFed": "लोगों को खिलाया",
+    "co2Reduced": "CO₂ कम किया (किलो)",
+    "donations": "कुल दान",
+    "successRate": "सफलता दर"
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "error": "एक त्रुटि हुई",
+    "success": "सफलता",
+    "cancel": "रद्द करें",
+    "confirm": "पुष्टि करें",
+    "save": "सहेजें",
+    "edit": "संपादित करें",
+    "delete": "हटाएं",
+    "search": "खोजें",
+    "filter": "फ़िल्टर",
+    "close": "बंद करें",
+    "viewDetails": "विवरण देखें",
+    "km": "किमी",
+    "kg": "किलो"
+  }
+}

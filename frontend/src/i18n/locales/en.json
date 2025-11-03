@@ -1,0 +1,84 @@
+{
+  "app": {
+    "name": "Zero Hunger",
+    "tagline": "Fighting Hunger, One Meal at a Time"
+  },
+  "nav": {
+    "home": "Home",
+    "donate": "Donate Food",
+    "browse": "Browse Donations",
+    "volunteer": "Volunteer",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "phone": "Phone Number",
+    "password": "Password",
+    "name": "Full Name",
+    "role": "I am a",
+    "donor": "Donor",
+    "receiver": "Receiver/NGO",
+    "volunteer": "Volunteer",
+    "loginSuccess": "Logged in successfully",
+    "registerSuccess": "Account created successfully",
+    "loginError": "Invalid credentials",
+    "requiredField": "This field is required"
+  },
+  "donation": {
+    "create": "Create Donation",
+    "foodType": "Food Type",
+    "quantity": "Quantity (kg)",
+    "servings": "Servings",
+    "vegetarian": "Vegetarian",
+    "nonVegetarian": "Non-Vegetarian",
+    "packaged": "Packaged",
+    "expiresAt": "Expires At",
+    "pickupAddress": "Pickup Address",
+    "notes": "Additional Notes",
+    "photos": "Upload Photos",
+    "submit": "Submit Donation",
+    "status": {
+      "open": "Open",
+      "claimed": "Claimed",
+      "assigned": "Assigned",
+      "picked_up": "Picked Up",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    }
+  },
+  "map": {
+    "title": "Food Donations Near You",
+    "searchArea": "Search this area",
+    "myLocation": "My Location",
+    "filters": "Filters"
+  },
+  "metrics": {
+    "kgSaved": "Kg Food Saved",
+    "peopleFed": "People Fed",
+    "co2Reduced": "CO₂ Reduced (kg)",
+    "donations": "Total Donations",
+    "successRate": "Success Rate"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "filter": "Filter",
+    "close": "Close",
+    "viewDetails": "View Details",
+    "km": "km",
+    "kg": "kg"
+  }
+}
